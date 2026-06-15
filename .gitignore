@@ -1,0 +1,47 @@
+# ==========================================================================
+# .gitignore for SDRPlayIntf - commit ONLY the code that produces the DLL
+# ==========================================================================
+
+# Ignore everything at the repository root by default...
+/*
+
+# ...then re-include only what is needed to build SDRPlayIntf.dll
+!/.gitignore
+!/README.md
+!/LICENSE
+!/SDRPlayIntf.sln
+!/SDRPlayIntf/
+!/SDRplayStreaming/
+
+# --- SDRPlayIntf project: keep sources, exclude build output ---
+SDRPlayIntf/Debug/
+SDRPlayIntf/Release/
+SDRPlayIntf/x64/
+SDRPlayIntf/Win32/
+SDRPlayIntf/*.user
+SDRPlayIntf/*.aps
+SDRPlayIntf/*.vcxproj.filters
+
+# --- SDRplayStreaming: keep ONLY the 3 headers the DLL depends on ---
+SDRplayStreaming/*
+!SDRplayStreaming/isdrplay_api.h
+!SDRplayStreaming/sdrplay_api_types.h
+!SDRplayStreaming/sdrplay_api_real.h
+
+# --- Common Visual Studio / build artifacts (anywhere) ---
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+Win32/
+.vs/
+*.user
+*.suo
+*.dll
+*.lib
+*.exp
+*.pdb
+*.obj
+*.ilk
+*.log

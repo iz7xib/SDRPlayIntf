@@ -1,0 +1,8 @@
+LIBRARY   SDRPLAYINTF
+EXPORTS
+   GetSdrInfo
+   StartRx
+   StopRx
+   SetRxFrequency
+   SetCtrlBits
+   ReadPort
