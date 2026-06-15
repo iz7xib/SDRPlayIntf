@@ -2,7 +2,7 @@
 // Dynamically loads sdrplay_api.dll and resolves function pointers at runtime.
 // This avoids type conflicts between our stub types and the real SDK headers.
 
-#include "../SDRplayStreaming/sdrplay_api_real.h"
+#include "sdrplay_api_real.h"
 #include "debug_log.h"
 #include "sdrplay_sdk_bridge.h"
 #include <windows.h>

@@ -2,7 +2,7 @@
 #include "skimsrv_types.h"
 #include "ini_config.h"
 #include "debug_log.h"
-#include "../SDRplayStreaming/isdrplay_api.h"
+#include "isdrplay_api.h"
 
 // Default settling time in milliseconds.
 // During this period, incoming IQ samples are discarded to avoid

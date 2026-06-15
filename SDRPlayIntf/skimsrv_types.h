@@ -9,7 +9,7 @@
 
 #include <windows.h>
 
-#include "../SDRplayStreaming/sdrplay_api_types.h"
+#include "sdrplay_api_types.h"
 
 // Forward declarations
 struct ISdrplayApi;

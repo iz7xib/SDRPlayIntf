@@ -84,10 +84,9 @@ SDRPlayIntf/
 ├── debug_log.h/.cpp                  # Logger diagnostico
 ├── sdrplay_api_real_impl.cpp         # Caricamento dinamico dell'API SDRplay
 ├── sdrplay_sdk_bridge.h/.cpp         # Bridge isolato verso l'SDK reale
-SDRplayStreaming/                     # Header condivisi (interfaccia DI)
-├── isdrplay_api.h
-├── sdrplay_api_types.h
-└── sdrplay_api_real.h
+├── isdrplay_api.h                    # Interfaccia DI per l'API SDRplay
+├── sdrplay_api_types.h               # Tipi SDRplay (layout compatibile SDK)
+└── sdrplay_api_real.h                # Dichiarazione implementazione reale
 ```
 
 ## Note

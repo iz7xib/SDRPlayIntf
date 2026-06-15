@@ -11,7 +11,6 @@
 !/LICENSE
 !/SDRPlayIntf.sln
 !/SDRPlayIntf/
-!/SDRplayStreaming/
 
 # --- SDRPlayIntf project: keep sources, exclude build output ---
 SDRPlayIntf/Debug/
@@ -21,12 +20,6 @@ SDRPlayIntf/Win32/
 SDRPlayIntf/*.user
 SDRPlayIntf/*.aps
 SDRPlayIntf/*.vcxproj.filters
-
-# --- SDRplayStreaming: keep ONLY the 3 headers the DLL depends on ---
-SDRplayStreaming/*
-!SDRplayStreaming/isdrplay_api.h
-!SDRplayStreaming/sdrplay_api_types.h
-!SDRplayStreaming/sdrplay_api_real.h
 
 # --- Common Visual Studio / build artifacts (anywhere) ---
 [Bb]in/

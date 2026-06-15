@@ -3,8 +3,8 @@
 // Handles device enumeration, selection, configuration (antenna, gain, decimation),
 // and lifecycle. Uses ISdrplayApi for dependency injection.
 
-#include "../SDRplayStreaming/isdrplay_api.h"
-#include "../SDRplayStreaming/sdrplay_api_types.h"
+#include "isdrplay_api.h"
+#include "sdrplay_api_types.h"
 #include "ini_config.h"
 #include "skimsrv_types.h"
 

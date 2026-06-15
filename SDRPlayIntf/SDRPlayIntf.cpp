@@ -12,8 +12,8 @@
 #include "streaming_engine.h"
 #include "freq_rotator.h"
 #include "debug_log.h"
-#include "../SDRplayStreaming/sdrplay_api_real.h"
-#include "../SDRplayStreaming/isdrplay_api.h"
+#include "sdrplay_api_real.h"
+#include "isdrplay_api.h"
 
 // ---------------------------------------------------------------------------
 // Global State
